@@ -1,0 +1,38 @@
+#include<stdio.h>
+int main (void)
+{
+	float num1, num2, sum, diff, product, quotient;
+	printf("ENTER FIRST NUMBER: ");
+	scanf("%f",&num1);
+	printf("ENTER SECOND NUMBER: ");
+	scanf("%f",&num2);
+	printf("\n AVAILABLE OPERATIONS: ");
+	printf("\n1-ADD,2-SUBTRACT,3-MULTIPLY,4-DIVIDE");
+	printf("\n ENTER YOUR CHOICE 1-4: ");
+	scanf("%d",&&choice);
+	
+	if(choice == 1)
+	{
+		sum= num1 + num2;
+		printf("%.1f + %.f", num1, num2, sum);
+	}
+	else if(choice == 2)
+	{
+	    diff= num1 + num2;
+		printf("%.1f + %.f", num1, num2, diff);
+	}	
+	else if(choice == 3)
+	{
+		product= num1 + num2;
+		printf("%.1f + %.f", num1, num2, product);
+	}
+	else if(choice == 4)
+	{
+	    quotient= num1 + num2;
+		printf("%.1f + %.f", num1/ num2, quotient);	
+	}
+	else printf(" Invalid Input!!!\nEnter correct option 1,2,3 4.");
+	}
+	
+	return 0;
+}
